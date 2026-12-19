@@ -4,7 +4,8 @@ A calorie, water, exercise and weight tracker that runs entirely in the browser.
 
 ![Dashboard](images/health_dashboard.png)
 
-**Live demo:** [YOUR-LIVE-DEMO-LINK](YOUR-LIVE-DEMO-LINK)
+**Live demo:**
+https://github.com/user-attachments/assets/1b6859ce-5344-48d9-a666-59ddc7330d17
 
 ## Screenshots
 
